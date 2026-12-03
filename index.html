@@ -1,12 +1,206 @@
 <!DOCTYPE html>
-<html lang="pt-Br">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio - Alberto Mario </title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio de Alberto Mario, estudante de Análise e Desenvolvimento de Sistemas e desenvolvedor em formação.">
+  <meta name="theme-color" content="#eaf8f7">
+  <title>Alberto Mario | Portfólio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-    <h1> Alberto Dev</h1>
-    
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Navegação principal">
+      <a class="brand" href="#inicio" aria-label="Alberto Mario - início">
+        <span class="brand-mark">AM</span>
+        <span>Alberto<span class="brand-accent">.</span></span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#sobre">Sobre mim</a></li>
+        <li><a href="#formacao">Formação</a></li>
+        <li><a href="#tecnologias">Tecnologias</a></li>
+        <li><a href="#cursos">Cursos</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a class="nav-contact" href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow"><span class="status-dot"></span> Portfólio pessoal</p>
+          <h1>Olá, eu sou <span>Alberto Mario.</span></h1>
+          <h2>Estudante de ADS e desenvolvedor em formação.</h2>
+          <p class="hero-description">
+            Estou construindo minha trajetória na tecnologia por meio dos estudos,
+            cursos e projetos práticos. Atualmente, meu foco de aprendizado é Java.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projetos">Conheça meus projetos</a>
+            <a class="button button-secondary" href="#contato">Entre em contato</a>
+          </div>
+          <div class="hero-note">
+            <span class="note-line"></span>
+            Aprendizado contínuo, um projeto de cada vez.
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Monograma AM em destaque">
+          <div class="visual-orbit orbit-one"></div>
+          <div class="visual-orbit orbit-two"></div>
+          <div class="profile-card">
+            <div class="profile-initials">AM</div>
+            <span class="profile-caption">ALBERTO MARIO</span>
+            <span class="profile-role">ADS • Tecnologia</span>
+          </div>
+          <span class="floating-tag tag-top">HTML & CSS</span>
+          <span class="floating-tag tag-bottom">Java em estudo</span>
+          <span class="decorative-dot dot-one"></span>
+          <span class="decorative-dot dot-two"></span>
+        </div>
+      </div>
+      <div class="hero-wave" aria-hidden="true"></div>
+    </section>
+
+    <section class="section" id="sobre">
+      <div class="container narrow-container">
+        <div class="section-heading">
+          <p class="eyebrow">01 / Apresentação</p>
+          <h2>Sobre <span>mim</span></h2>
+        </div>
+        <div class="about-panel">
+          <div class="about-symbol" aria-hidden="true">{"</>"}</div>
+          <div>
+            <p>
+              Sou Alberto Mario, estudante de Análise e Desenvolvimento de Sistemas
+              na Universidade Anhanguera, em São José dos Campos.
+            </p>
+            <p>
+              Tenho cursos com certificados em Python, PHP, HTML, CSS e React.
+              Atualmente, estou cursando ADS e estudando Java, buscando ampliar
+              meus conhecimentos e desenvolver projetos para praticar o que aprendo.
+            </p>
+            <p>
+              Este portfólio reúne minha trajetória de estudos e será atualizado
+              conforme eu desenvolver novos projetos e adquirir novas experiências.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="formacao">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">02 / Minha jornada</p>
+          <h2>Formação e <span>estudos atuais</span></h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <span class="timeline-icon" aria-hidden="true">🎓</span>
+            <div class="timeline-content">
+              <span class="timeline-label">Em andamento</span>
+              <h3>Análise e Desenvolvimento de Sistemas (ADS)</h3>
+              <p>Universidade Anhanguera — São José dos Campos</p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-icon" aria-hidden="true">☕</span>
+            <div class="timeline-content">
+              <span class="timeline-label">Em andamento</span>
+              <h3>Estudos de Java</h3>
+              <p>Aprendizado da linguagem Java e desenvolvimento de software.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="tecnologias">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">03 / Ferramentas e conhecimentos</p>
+          <h2>Tecnologias que <span>estudo</span></h2>
+          <p class="section-intro">Tecnologias presentes na minha jornada de aprendizado.</p>
+        </div>
+        <div class="technology-grid">
+          <article class="technology-card"><span class="tech-icon">Py</span><h3>Python</h3><p>Curso realizado</p></article>
+          <article class="technology-card"><span class="tech-icon">PHP</span><h3>PHP</h3><p>Curso realizado</p></article>
+          <article class="technology-card"><span class="tech-icon">5</span><h3>HTML</h3><p>Curso realizado</p></article>
+          <article class="technology-card"><span class="tech-icon">#</span><h3>CSS</h3><p>Curso realizado</p></article>
+          <article class="technology-card"><span class="tech-icon">⚛</span><h3>React</h3><p>Curso realizado</p></article>
+          <article class="technology-card technology-current"><span class="tech-icon">☕</span><h3>Java</h3><p>Estudando atualmente</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="cursos">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">04 / Aprendizado</p>
+          <h2>Cursos e <span>certificados</span></h2>
+          <p class="section-intro">
+            Cursos concluídos com diplomas/certificados, conforme informado.
+          </p>
+        </div>
+        <div class="course-list">
+          <div class="course-item"><span class="course-check">✓</span><span>Python</span><span class="course-status">Concluído</span></div>
+          <div class="course-item"><span class="course-check">✓</span><span>PHP</span><span class="course-status">Concluído</span></div>
+          <div class="course-item"><span class="course-check">✓</span><span>HTML</span><span class="course-status">Concluído</span></div>
+          <div class="course-item"><span class="course-check">✓</span><span>CSS</span><span class="course-status">Concluído</span></div>
+          <div class="course-item"><span class="course-check">✓</span><span>React</span><span class="course-status">Concluído</span></div>
+        </div>
+        <p class="small-note">Os nomes das instituições, cargas horárias e datas dos certificados poderão ser acrescentados quando você fornecer esses dados.</p>
+      </div>
+    </section>
+
+    <section class="section" id="projetos">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">05 / Prática</p>
+          <h2>Meus <span>projetos</span></h2>
+          <p class="section-intro">
+            Aqui ficarão em destaque os projetos que desenvolver e publicar no GitHub.
+          </p>
+        </div>
+        <div class="projects-empty">
+          <div class="projects-code" aria-hidden="true">&lt;/&gt;</div>
+          <h3>Novos projetos em construção</h3>
+          <p>Estou trabalhando para transformar meus estudos em projetos práticos. Em breve, esta seção terá novidades.</p>
+          <a class="text-link" href="https://github.com/albertomario1976" target="_blank" rel="noopener noreferrer">Visitar meu GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contato">
+      <div class="container contact-panel">
+        <div>
+          <p class="eyebrow">06 / Vamos conversar</p>
+          <h2>Vamos construir <span>conexões?</span></h2>
+          <p>Estou aberto a conexões, troca de conhecimentos e oportunidades para continuar aprendendo e evoluindo na área de tecnologia.</p>
+        </div>
+        <div class="contact-links">
+          <a class="button button-light" href="https://github.com/albertomario1976" target="_blank" rel="noopener noreferrer">Meu GitHub <span aria-hidden="true">↗</span></a>
+          <!-- Adicione aqui seu link do LinkedIn quando confirmar o endereço do perfil. -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <a class="brand footer-brand" href="#inicio"><span class="brand-mark">AM</span><span>Alberto<span class="brand-accent">.</span></span></a>
+      <p>Desenvolvido por Alberto Mario.</p>
+      <p>© <span id="current-year">2026</span> • Todos os direitos reservados.</p>
+    </div>
+  </footer>
 </body>
 </html>
